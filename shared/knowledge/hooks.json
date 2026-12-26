@@ -1,0 +1,11 @@
+{
+  "$comment": "First-line shapes scored by tools/hookscore.py. Shapes, not scripts: fill with the real news, date and surface.",
+  "families": [
+    {"name": "change-first", "markers": ["moves to", "changes", "starts", "ends", "from monday", "from friday", "new hours"], "note": "The change and its date in line one."},
+    {"name": "stock-truth", "markers": ["back in stock", "restock", "sold out", "last pieces", "arrived"], "note": "Honest stock news for people who asked."},
+    {"name": "service-first", "markers": ["your order", "we reply", "open today", "closed", "ready for pickup"], "note": "The customer's own context first."},
+    {"name": "question", "markers": ["?"], "note": "A question answerable in three words."},
+    {"name": "who-can-skip", "markers": ["for ", "everyone else can skip", "only if"], "note": "Subset news labelled as subset news."},
+    {"name": "digest", "markers": ["this week", "roundup", "shelf update", "stock update"], "note": "A contents promise for a bundle update."}
+  ]
+}

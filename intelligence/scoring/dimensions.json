@@ -1,0 +1,209 @@
+{
+  "$comment": "Component weights for the seven WhatsMind scores. Every score is an estimate of quality against written criteria, NOT a prediction of replies, orders or growth.",
+  "version": "1.0.0",
+  "scores": {
+    "permission": {
+      "label": "Permission Score",
+      "weight": 0.2,
+      "ceiling_rule": "A broadcast or offer with no consent basis fails validation; reach without permission is not scored, it is stopped.",
+      "components": {
+        "opt_in": {
+          "label": "OPT-IN",
+          "weight": 0.35,
+          "basis": "The audience asked for this kind of message, and the record exists."
+        },
+        "audience_fit": {
+          "label": "AUDIENCE FIT",
+          "weight": 0.25,
+          "basis": "The segment matches the promise made at opt-in; subset news is labelled."
+        },
+        "frequency": {
+          "label": "FREQUENCY",
+          "weight": 0.2,
+          "basis": "The send keeps the promised ceiling and lands inside stated hours."
+        },
+        "exit_path": {
+          "label": "EXIT PATH",
+          "weight": 0.2,
+          "basis": "Stopping is one reply, stated inside the message where a forward keeps it."
+        }
+      }
+    },
+    "clarity": {
+      "label": "Clarity Score",
+      "weight": 0.18,
+      "ceiling_rule": "A first line that hides the news caps clarity at 40; the chat list preview is where the block decision happens.",
+      "components": {
+        "first_line": {
+          "label": "FIRST LINE",
+          "weight": 0.35,
+          "basis": "The first line carries the news or the customer's context, readable in the preview."
+        },
+        "one_ask": {
+          "label": "ONE ASK",
+          "weight": 0.25,
+          "basis": "One ask per message, answerable in one short reply."
+        },
+        "scannable": {
+          "label": "SCANNABLE",
+          "weight": 0.2,
+          "basis": "Short lines, formatting for scanning, no wall of text."
+        },
+        "context_link": {
+          "label": "CONTEXT LINK",
+          "weight": 0.2,
+          "basis": "Every link travels with a sentence saying what is behind it."
+        }
+      }
+    },
+    "service": {
+      "label": "Service Score",
+      "weight": 0.16,
+      "ceiling_rule": "A reply promise nobody staffs caps service at 35 until hours and owners are real.",
+      "components": {
+        "hours_stated": {
+          "label": "HOURS STATED",
+          "weight": 0.3,
+          "basis": "Staffed hours and the first-reply promise are stated where customers look."
+        },
+        "reply_path": {
+          "label": "REPLY PATH",
+          "weight": 0.3,
+          "basis": "Replying is effortless and a human door is always visible."
+        },
+        "expectation": {
+          "label": "EXPECTATION",
+          "weight": 0.2,
+          "basis": "What happens next, and when, is said before the customer has to ask."
+        },
+        "handoff": {
+          "label": "HANDOFF",
+          "weight": 0.2,
+          "basis": "Context travels between humans; nobody repeats their order number."
+        }
+      }
+    },
+    "structure": {
+      "label": "Structure Score",
+      "weight": 0.14,
+      "ceiling_rule": "Surfaces with no stated job cap structure at 50 until each has a one-line purpose.",
+      "components": {
+        "surface_jobs": {
+          "label": "SURFACE JOBS",
+          "weight": 0.35,
+          "basis": "Chat, catalog, Status, Channel, group and broadcast each have one job."
+        },
+        "findability": {
+          "label": "FINDABILITY",
+          "weight": 0.25,
+          "basis": "Prices, hours and answers can be found again without asking."
+        },
+        "labels": {
+          "label": "LABELS",
+          "weight": 0.2,
+          "basis": "Labels match consent and behaviour, and change what gets sent."
+        },
+        "dead_weight": {
+          "label": "NO DEAD WEIGHT",
+          "weight": 0.2,
+          "basis": "Stale catalog items, silent groups and unused labels are removed."
+        }
+      }
+    },
+    "safety": {
+      "label": "Safety Score",
+      "weight": 0.14,
+      "ceiling_rule": "Scam patterns, undisclosed sponsorship or unofficial bulk tools fail validation outright.",
+      "components": {
+        "policy_fit": {
+          "label": "POLICY FIT",
+          "weight": 0.35,
+          "basis": "Send type matches its consent category; frequency ceilings hold."
+        },
+        "scam_defence": {
+          "label": "SCAM DEFENCE",
+          "weight": 0.25,
+          "basis": "Customers are warned about code requests and impersonators, by name."
+        },
+        "number_privacy": {
+          "label": "NUMBER PRIVACY",
+          "weight": 0.2,
+          "basis": "Account hardened, linked devices audited, privacy settings deliberate."
+        },
+        "incident_readiness": {
+          "label": "INCIDENT READINESS",
+          "weight": 0.2,
+          "basis": "A written incident script with named roles exists before it is needed."
+        }
+      }
+    },
+    "brand": {
+      "label": "Brand Score",
+      "weight": 0.08,
+      "ceiling_rule": "Undisclosed sponsored or affiliate content fails validation.",
+      "components": {
+        "voice": {
+          "label": "VOICE",
+          "weight": 0.35,
+          "basis": "Sounds like the people in voice.md, not a form letter in a chat app."
+        },
+        "consistency": {
+          "label": "CONSISTENCY",
+          "weight": 0.25,
+          "basis": "Profile, catalog, greeting and messages tell one story."
+        },
+        "recognizability": {
+          "label": "RECOGNIZABLE",
+          "weight": 0.2,
+          "basis": "A customer could name this shop from one forwarded message."
+        },
+        "restraint": {
+          "label": "RESTRAINT",
+          "weight": 0.2,
+          "basis": "Value first; the number helps even when nothing is being sold."
+        }
+      }
+    },
+    "conversion": {
+      "label": "Conversion Score",
+      "weight": 0.1,
+      "ceiling_rule": "Paywalling or degrading the free service rhythm caps conversion at 25.",
+      "components": {
+        "offer_clarity": {
+          "label": "OFFER CLARITY",
+          "weight": 0.35,
+          "basis": "What is offered, for whom, at what honest price or effort."
+        },
+        "free_line": {
+          "label": "FREE LINE",
+          "weight": 0.25,
+          "basis": "Service, catalog and channel rhythm stay whole; offers are additional."
+        },
+        "path": {
+          "label": "PATH",
+          "weight": 0.2,
+          "basis": "One clear next step, no detours or dark patterns."
+        },
+        "support": {
+          "label": "SUPPORT",
+          "weight": 0.2,
+          "basis": "Support, refund and cancellation paths are named and staffed."
+        }
+      }
+    }
+  },
+  "verdicts": {
+    "STRONG": {
+      "min": 80
+    },
+    "SOLID": {
+      "min": 65
+    },
+    "WORKABLE": {
+      "min": 50
+    },
+    "WEAK": {
+      "min": 0
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "$comment": "Rubric for the Business profile audit in wa-profile. Judged by reading, marked REVIEWED.",
+  "checks": [
+    {"name": "name-is-the-business", "basis": "Real business name, no keyword stuffing, matches sign and invoice."},
+    {"name": "photo-at-chat-list-size", "basis": "Recognisable logo or face as a thumbnail, not a shrunken flyer."},
+    {"name": "promise-in-description", "basis": "Who it serves, what lands weekly, hours, who should use another channel."},
+    {"name": "hours-match-reality", "basis": "Profile hours, greeting and away message all tell the same story."},
+    {"name": "catalog-truth", "basis": "Listed items exist, prices complete, sold-out items removed."},
+    {"name": "first-chat-path", "basis": "A stranger knows the next step: catalog, question, or order, in one screen."}
+  ]
+}

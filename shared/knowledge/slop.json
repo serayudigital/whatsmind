@@ -1,0 +1,33 @@
+{
+  "$comment": "Stock phrases that mark generated or corporate text in a chat app. Used by tools/detector.py and tools/humanizer.py.",
+  "phrases": [
+    "dear valued customer",
+    "we are thrilled to announce",
+    "exciting news",
+    "kindly be informed",
+    "please be advised",
+    "in today's fast-paced world",
+    "delve into",
+    "unlock the power",
+    "game-changer",
+    "game changer",
+    "take it to the next level",
+    "at the end of the day",
+    "needless to say",
+    "furthermore",
+    "moreover",
+    "it is important to note",
+    "a wide range of",
+    "cutting-edge",
+    "revolutionize",
+    "seamless experience",
+    "join our vibrant community",
+    "grab yours now",
+    "don't miss out",
+    "limited time only",
+    "act now",
+    "guaranteed results",
+    "secret formula",
+    "one weird trick"
+  ]
+}

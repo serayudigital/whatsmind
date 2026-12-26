@@ -1,0 +1,25 @@
+{
+  "$comment": "Why customers keep the number unmuted and unblocked: promises kept, service answered, consent respected. Retention here means trust over weeks, not session length.",
+  "patterns": [
+    {
+      "name": "calendar-promise",
+      "basis": "Updates that land when promised build habit; erratic bursts teach customers to mute."
+    },
+    {
+      "name": "first-reply-speed",
+      "basis": "A first chat answered inside the stated promise is the strongest early trust signal a team controls."
+    },
+    {
+      "name": "consent-kept",
+      "basis": "Sending only what was asked for, at the promised frequency, is retention work, not just compliance."
+    },
+    {
+      "name": "named-recognition",
+      "basis": "Customers credited by name, with permission, return more reliably than customers chased by offers."
+    },
+    {
+      "name": "quiet-usefulness",
+      "basis": "A true catalog and clear hours give people a reason to keep the number without any notification."
+    }
+  ]
+}

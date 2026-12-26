@@ -1,0 +1,41 @@
+{
+  "$comment": "First lines for messages, broadcasts and channel updates. The first line is read in the chat list preview; it carries the news or the customer's context.",
+  "families": [
+    {
+      "name": "change-first",
+      "shape": "The {thing} {changes} on {date}.",
+      "when": "Hours, rhythm and rule changes customers must act on.",
+      "trap": "Greeting first, news in paragraph three."
+    },
+    {
+      "name": "stock-truth",
+      "shape": "{Item} is back - {count} pieces in the catalog.",
+      "when": "Restocks for people who asked to be told.",
+      "trap": "Scarcity that is not real, or counts nobody verified."
+    },
+    {
+      "name": "service-first",
+      "shape": "Hi {name}, your {order} {status}.",
+      "when": "Order and service updates to a named person.",
+      "trap": "Broadcast wording pasted into a private chat."
+    },
+    {
+      "name": "who-can-skip",
+      "shape": "For {subset}: {news}. Everyone else can skip this.",
+      "when": "Subset news on a broad surface.",
+      "trap": "Sending subset news to the whole list anyway."
+    },
+    {
+      "name": "question",
+      "shape": "{Specific question answerable in three words}?",
+      "when": "Feedback, choices and group prompts.",
+      "trap": "Questions so broad replying feels like homework."
+    },
+    {
+      "name": "honest-pause",
+      "shape": "{Rhythm item} pauses until {date}. Here is why, and what runs instead.",
+      "when": "Closures, breaks and cancellations.",
+      "trap": "Silent closure customers discover at the door."
+    }
+  ]
+}

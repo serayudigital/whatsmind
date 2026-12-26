@@ -1,0 +1,25 @@
+{
+  "$comment": "How to read WhatsApp numbers without inventing benchmarks. Compare your rows to each other; small samples are named as small.",
+  "rules": [
+    {
+      "name": "per-thousand",
+      "basis": "Replies, orders and blocks per 1,000 sent, so lists of different sizes compare fairly."
+    },
+    {
+      "name": "blocks-are-cost",
+      "basis": "Every send is judged with its block rate beside its orders, never instead of them."
+    },
+    {
+      "name": "like-with-like",
+      "basis": "Broadcast against broadcast, Status against Status; surfaces are not interchangeable."
+    },
+    {
+      "name": "medians-over-peaks",
+      "basis": "Medians by type and surface, so one loud send does not set the standard."
+    },
+    {
+      "name": "score-check",
+      "basis": "Record draft scores at send time and test whether higher scores earned more replies for you."
+    }
+  ]
+}

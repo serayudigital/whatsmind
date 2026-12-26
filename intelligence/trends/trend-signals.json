@@ -1,0 +1,25 @@
+{
+  "$comment": "Signals a team can observe by hand, without scraping. Every number is the team's own count.",
+  "signals": [
+    {
+      "name": "repeated-questions",
+      "basis": "The same question counted across weeks is demand speaking plainly."
+    },
+    {
+      "name": "status-replies",
+      "basis": "Which Status frames earn replies, counted per sequence."
+    },
+    {
+      "name": "catalog-enquiries",
+      "basis": "Items customers ask about before ordering show where descriptions fail."
+    },
+    {
+      "name": "block-spikes",
+      "basis": "Blocks after a send are a trend signal about consent and frequency, read immediately."
+    },
+    {
+      "name": "exit-reasons",
+      "basis": "Reasons customers stated for leaving or not buying, recorded only when stated."
+    }
+  ]
+}

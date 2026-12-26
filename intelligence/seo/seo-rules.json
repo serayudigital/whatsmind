@@ -1,0 +1,25 @@
+{
+  "$comment": "Findability on WhatsApp is not web SEO: it is being the number customers saved, named clearly, and can find again in their chat list.",
+  "rules": [
+    {
+      "name": "sayable-name",
+      "basis": "Profile name is the real business name, spelled once and said aloud without confusion."
+    },
+    {
+      "name": "saved-number",
+      "basis": "Broadcasts and Status only reach contacts who saved the number; earn the save, never fake it."
+    },
+    {
+      "name": "catalog-words",
+      "basis": "Items named in customer words, so search inside the chat finds them."
+    },
+    {
+      "name": "doorway-links",
+      "basis": "Chat links where trust already exists: profile, packaging, receipts, website."
+    },
+    {
+      "name": "no-keyword-stuffing",
+      "basis": "Names stuffed with keywords read as spam and risk the number."
+    }
+  ]
+}
